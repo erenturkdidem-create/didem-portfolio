@@ -1,13 +1,67 @@
 {
   "projects": [
-    { "title": "Walrus", "subtitle": "Brand Identity & Packaging", "year": "2024", "thumbnail": "assets/images/thumb-walrus.png", "images": [] },
-    { "title": "Arcana Secret Studio", "subtitle": "Creative Studio Brand Identity", "year": "2025", "thumbnail": "assets/images/thumb-arcana.png", "images": [] },
-    { "title": "Flux", "subtitle": "Exhibition Signage & Identity", "year": "2023", "thumbnail": "assets/images/thumb-flux.png", "images": [] },
-    { "title": "Held Together", "subtitle": "Editorial & Zine Design", "year": "2024", "thumbnail": "assets/images/thumb-held-together.png", "images": [] },
-    { "title": "Bitti", "subtitle": "Calendar App UI Design", "year": "2024", "thumbnail": "assets/images/thumb-bitti.png", "images": [] },
-    { "title": "Retro", "subtitle": "Small Business Identity & Analysis", "year": "2023-25", "thumbnail": "assets/images/thumb-retro.png", "images": [] },
-    { "title": "Nothing Else Matters", "subtitle": "Public Space Campaign", "year": "2024", "thumbnail": "assets/images/thumb-nothing-else.png", "images": [] },
-    { "title": "Turkish Table", "subtitle": "Illustrated Cookbook", "year": "2024", "thumbnail": "assets/images/thumb-turkish-table.png", "images": [] },
-    { "title": "In Plain Type", "subtitle": "Typographic Concepts", "year": "2023", "thumbnail": "assets/images/thumb-plain-type.png", "images": [] }
+    {
+      "title": "Walrus Creative Works",
+      "subtitle": "Marketing Agency Brand Identity",
+      "year": "2025-26",
+      "thumbnail": "assets/images/thumb-walrus.png",
+      "images": []
+    },
+    {
+      "title": "Arcana Secret Studio",
+      "subtitle": "Couture Studio Brand Identity",
+      "year": "2026",
+      "thumbnail": "assets/images/thumb-arcana.png",
+      "images": []
+    },
+    {
+      "title": "Flux",
+      "subtitle": "Exhibition Signage & Identity",
+      "year": "2023",
+      "thumbnail": "assets/images/thumb-flux.png",
+      "images": []
+    },
+    {
+      "title": "Held Together",
+      "subtitle": "Illustrated Children's Book",
+      "year": "2024",
+      "thumbnail": "assets/images/thumb-held-together.png",
+      "images": []
+    },
+    {
+      "title": "Bitti",
+      "subtitle": "Calendar App UI Design",
+      "year": "2026",
+      "thumbnail": "assets/images/thumb-bitti.png",
+      "images": []
+    },
+    {
+      "title": "Studio Roko",
+      "subtitle": "Small Business Identity & Products",
+      "year": "2025-26",
+      "thumbnail": "assets/images/thumb-retro.png",
+      "images": []
+    },
+    {
+      "title": "Nothing Else Matters More Than Love",
+      "subtitle": "Festival Collateral & Campaign Identity",
+      "year": "2024",
+      "thumbnail": "assets/images/thumb-nothing-else.png",
+      "images": []
+    },
+    {
+      "title": "Turkish Table",
+      "subtitle": "Illustrated Cookbook",
+      "year": "2024",
+      "thumbnail": "assets/images/thumb-turkish-table.png",
+      "images": []
+    },
+    {
+      "title": "In Plain Type",
+      "subtitle": "Typographic Concept Book",
+      "year": "2026",
+      "thumbnail": "assets/images/thumb-plain-type.png",
+      "images": []
+    }
   ]
 }
