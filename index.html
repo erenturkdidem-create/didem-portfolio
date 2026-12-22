@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Didem Erentürk - Graphic Designer &amp; Illustrator</title>
+  <link rel="icon" type="image/svg+xml" href="assets/svg/icon.svg" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Didem Erentürk — Graphic Designer & Illustrator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Emoji Rain Layer -->
+  <div id="emoji-rain-container" aria-hidden="true"></div>
+
+  <!-- Sticky Top-Right Kebab Menu (39x39 Dark Box, Square Dots) -->
+  <header id="main-nav" class="kebab-wrapper">
+    <nav id="kebab-dropdown" class="kebab-menu" aria-label="Primary Navigation">
+      <a href="#about" class="pill-btn nav-link">about me</a>
+      <a href="#projects" class="pill-btn nav-link">projects</a>
+      <a href="assets/cv.pdf" target="_blank" rel="noopener noreferrer" class="pill-btn">cv</a>
+      <a href="#contact" class="pill-btn nav-link">contact</a>
+    </nav>
+    <button id="kebab-toggle" class="square-icon-btn dark-box kebab-btn" aria-label="Toggle Menu" aria-expanded="false">
+      <svg class="kebab-icon" width="4" height="18" viewBox="0 0 4 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="0.25" y="0.5" width="3.5" height="3.5" fill="#F9F9F9"/>
+        <rect x="0.25" y="7.25" width="3.5" height="3.5" fill="#F9F9F9"/>
+        <rect x="0.25" y="14" width="3.5" height="3.5" fill="#F9F9F9"/>
+      </svg>
+    </button>
+  </header>
+
+  <!-- MAIN PORTFOLIO VIEW -->
+  <main id="main-view">
+
+    <!-- 1. LANDING SECTION -->
+    <section id="home" class="landing-section">
+      <div class="svg-swap-box heading-portfolio" data-mobile-cycle="true">
+        <img src="assets/svg/portfolio-default.svg" alt="Portfolio" class="svg-default" />
+        <img src="assets/svg/portfolio-hover.svg" alt="" class="svg-hover" aria-hidden="true" />
+      </div>
+
+      <p class="hero-subtitle text-16-reg">Didem Erentürk</p>
+
+      <div class="stickers-row">
+        <!-- Sticker A: About Me -->
+        <a href="#about" class="sticker-item sticker-pos-1" aria-label="Scroll to About Me">
+          <span class="pill-btn sticker-tooltip">about me</span>
+          <img src="assets/svg/sticker-me.svg" alt="About Me Sticker" class="sticker-img" />
+        </a>
+
+        <!-- Sticker B: Candy Emoji Rain (No tooltip text) -->
+        <button type="button" class="sticker-item sticker-pos-2" data-rain="🍬" aria-label="Candy Easter Egg">
+          <img src="assets/svg/sticker-candy.svg" alt="Candy Sticker" class="sticker-img" />
+        </button>
+
+        <!-- Sticker C: Projects Arrow -->
+        <a href="#projects" class="sticker-item sticker-pos-3" aria-label="Scroll to Projects">
+          <span class="pill-btn sticker-tooltip">projects</span>
+          <img src="assets/svg/sticker-arrow.svg" alt="Down Arrow Sticker" class="sticker-img" />
+        </a>
+
+        <!-- Sticker D: Nazar Emoji Rain (No tooltip text) -->
+        <button type="button" class="sticker-item sticker-pos-4" data-rain="🧿" aria-label="Nazar Easter Egg">
+          <img src="assets/svg/sticker-nazar.svg" alt="Nazar Sticker" class="sticker-img" />
+        </button>
+
+        <!-- Sticker E: CV Key -->
+        <a href="assets/cv.pdf" target="_blank" rel="noopener noreferrer" class="sticker-item sticker-pos-5" aria-label="Open CV PDF">
+          <span class="pill-btn sticker-tooltip">cv</span>
+          <img src="assets/svg/sticker-key.svg" alt="Key Sticker" class="sticker-img" />
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="about-section">
+      <!-- Oversized "ooo" anchored top-left, bleeding off the left edge -->
+      <div class="about-ooo-row">
+        <div class="svg-swap-box heading-ooo" data-mobile-cycle="true">
+          <img src="assets/svg/ooo-default.svg" alt="ooo" class="svg-default" />
+          <img src="assets/svg/ooo-hover.svg" alt="" class="svg-hover" aria-hidden="true" />
+        </div>
+      </div>
+
+      <div class="page-container">
+        <div class="about-main-row">
+          <!-- Left: ABOUT ME handwritten heading -->
+          <div class="about-left-col">
+            <div class="svg-swap-box heading-aboutme" data-mobile-cycle="true">
+              <img src="assets/svg/aboutme-default.svg" alt="About Me" class="svg-default" />
+              <img src="assets/svg/aboutme-hover.svg" alt="" class="svg-hover" aria-hidden="true" />
+            </div>
+          </div>
+
+          <!-- Center: Portrait Photo -->
+          <div id="portrait-card" class="portrait-box">
+            <img src="assets/images/photo-default.png" alt="Didem Erentürk" class="photo-default" />
+            <img src="assets/images/photo-hover.png" alt="Didem Erentürk smiling" class="photo-hover" />
+          </div>
+
+          <!-- Right: Bio Copy + eee continuing from bottom-right of photo -->
+          <div class="about-right-col">
+            <div class="about-bio">
+              <h1 class="text-16-bold bio-title">
+                Hello, My name is
+                <span class="diedem-wrap">
+                  Diedm.
+                  <span class="svg-swap-box heading-didem" data-mobile-cycle="true">
+                    <img src="assets/svg/didem-default.svg" alt="Didem" class="svg-default" />
+                    <img src="assets/svg/didem-hover.svg" alt="" class="svg-hover" aria-hidden="true" />
+                  </span>
+                </span>
+                <br />
+                I’m a graphic designer &amp; illustrator
+                <br />
+                based in Rome, Italy.
+              </h1>
+
+              <p class="text-12-reg bio-paragraph">
+                I love exploring new media, learning different techniques, experimenting with various styles and meeting creative people. I'm driven by curiosity and a passion for artistic practice.
+              </p>
+              <p class="text-12-reg bio-paragraph">
+                I like to employ bold graphics and colorful visuals that integrate playfulness into function. My work deals with visual storytelling and a variety of issues such as expression, inclusion, and identity.
+              </p>
+            </div>
+
+            <!-- eee continuing below bio from bottom-right corner of photo -->
+            <div class="svg-swap-box heading-eee" data-mobile-cycle="true">
+              <img src="assets/svg/eee-default.svg" alt="" class="svg-default" aria-hidden="true" />
+              <img src="assets/svg/eee-hover.svg" alt="" class="svg-hover" aria-hidden="true" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Skills & Languages 2-Column Split -->
+        <div class="skills-languages-grid">
+          <div class="sl-column">
+            <h2 class="text-16-bold section-label">Skills &amp; Services</h2>
+            <div class="tags-cluster">
+              <button type="button" class="service-pill">Brand Design</button>
+              <button type="button" class="service-pill">Logo Design</button>
+              <button type="button" class="service-pill">Print Collateral</button>
+              <button type="button" class="service-pill">Visual Identity</button>
+              <button type="button" class="service-pill">Marketing &amp; Social Media Management</button>
+              <button type="button" class="service-pill">Web Design</button>
+              <button type="button" class="service-pill">UX / UI</button>
+              <button type="button" class="service-pill">Custom Asset Design</button>
+              <button type="button" class="service-pill">Painting</button>
+              <button type="button" class="service-pill">Packaging Design</button>
+              <button type="button" class="service-pill">Illustration</button>
+            </div>
+          </div>
+
+          <div class="sl-column">
+            <h2 class="text-16-bold section-label">Languages</h2>
+            <div class="languages-list">
+              <button type="button" class="lang-bar lang-blue" data-lang="English" data-level="Fluent (C1)">
+                <span class="lang-name">English</span>
+                <span class="lang-level">Fluent (C2)</span>
+              </button>
+              <button type="button" class="lang-bar lang-yellow" data-lang="Turkish" data-level="Native">
+                <span class="lang-name">Turkish</span>
+                <span class="lang-level">Native</span>
+              </button>
+              <button type="button" class="lang-bar lang-pink" data-lang="Italian" data-level="Pre-Intermediate (B1)">
+                <span class="lang-name">Italian</span>
+                <span class="lang-level">Pre-Intermediate (B1)</span>
+              </button>
+              <button type="button" class="lang-bar lang-green" data-lang="French" data-level="Beginner (A1)">
+                <span class="lang-name">French</span>
+                <span class="lang-level">Beginner (A1)</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PROJECTS SECTION -->
+    <section id="projects" class="projects-section">
+      <!-- Full-bleed heading cluster so eee2 & exclamation1 bleed off edges -->
+      <div class="projects-headings-cluster">
+        <div class="svg-swap-box heading-eee2" data-mobile-cycle="true">
+          <img src="assets/svg/eee2-default.svg" alt="" class="svg-default" aria-hidden="true" />
+          <img src="assets/svg/eee2-hover.svg" alt="" class="svg-hover" aria-hidden="true" />
+        </div>
+        <div class="svg-swap-box heading-projects" data-mobile-cycle="true">
+          <img src="assets/svg/projects-default.svg" alt="Projects" class="svg-default" />
+          <img src="assets/svg/projects-hover.svg" alt="" class="svg-hover" aria-hidden="true" />
+        </div>
+        <div class="svg-swap-box heading-exclamation1" data-mobile-cycle="true">
+          <img src="assets/svg/exclamation1-default.svg" alt="" class="svg-default" aria-hidden="true" />
+          <img src="assets/svg/exclamation1-hover.svg" alt="" class="svg-hover" aria-hidden="true" />
+        </div>
+      </div>
+
+      <div class="page-container">
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4. FOOTER (Larger top padding, 60px bottom padding, large exclamation2) -->
+    <footer id="contact" class="site-footer">
+      <div class="svg-swap-box heading-exclamation2" data-mobile-cycle="true">
+        <img src="assets/svg/exclamation2-default.svg" alt="" class="svg-default" aria-hidden="true" />
+        <img src="assets/svg/exclamation2-hover.svg" alt="" class="svg-hover" aria-hidden="true" />
+      </div>
+
+      <div class="socials-row">
+        <a href="https://www.linkedin.com/in/didem-erent%C3%BCrk/" target="_blank" rel="noopener noreferrer" class="social-item social-linkedin" aria-label="LinkedIn">
+          <span class="pill-btn sticker-tooltip">didem-erenturk</span>
+          <svg class="social-icon" width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8.5h4V23h-4V8.5zm7.5 0h3.8v2h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-7.4c0-1.76-.03-4.03-2.46-4.03-2.46 0-2.84 1.92-2.84 3.9V23h-4V8.5z"/>
+          </svg>
+        </a>
+
+        <a href="https://www.instagram.com/erendxdm/" target="_blank" rel="noopener noreferrer" class="social-item social-instagram" aria-label="Instagram">
+          <span class="pill-btn sticker-tooltip">@erendxdm</span>
+          <svg class="social-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+
+        <button type="button" id="copy-email-btn" class="social-item social-mail" aria-label="Copy Email Address">
+          <span class="pill-btn sticker-tooltip">erenturkdidem@gmail.com</span>
+          <svg class="social-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg>
+        </button>
+
+        <a href="https://www.behance.net/didemerentrk" target="_blank" rel="noopener noreferrer" class="social-item social-behance" aria-label="Behance">
+          <span class="pill-btn sticker-tooltip">didemerentrk</span>
+          <svg class="social-icon" width="32" height="28" viewBox="0 0 28 20" fill="currentColor">
+            <path d="M11.2 9.1c1.1-.6 1.7-1.6 1.7-2.9 0-2.4-1.8-3.7-4.7-3.7H1v15h7.5c3.2 0 5.1-1.5 5.1-4.2 0-2-1-3.5-2.4-4.2zM4.3 5.2h3.4c1.3 0 2.1.6 2.1 1.7 0 1.1-.8 1.7-2.1 1.7H4.3V5.2zm3.7 9.6H4.3v-3.8H8c1.5 0 2.4.7 2.4 1.9 0 1.3-.9 1.9-2.4 1.9zM24.2 4.3h-6.4v1.8h6.4V4.3zm-3.1 2.7c-3.3 0-5.6 2.4-5.6 5.6 0 3.4 2.2 5.5 5.7 5.5 2.6 0 4.5-1.3 5.2-3.5h-2.8c-.4.8-1.2 1.2-2.3 1.2-1.6 0-2.6-1-2.7-2.5h8c.1-.4.1-.8.1-1.2 0-3.1-2.1-5.1-5.6-5.1zm-2.5 4.4c.2-1.3 1.1-2.2 2.5-2.2 1.4 0 2.3.9 2.4 2.2h-4.9z"/>
+          </svg>
+        </a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- PROJECT DETAIL & WORK IN PROGRESS VIEW -->
+  <section id="project-detail-view" class="detail-view hidden" aria-hidden="true">
+    <!-- Sharp rectangular back arrow -->
+    <button id="back-to-projects" class="square-icon-btn light-box" aria-label="Back to projects">
+      <svg class="back-arrow-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M10.5 13L5.5 8L10.5 3" stroke="#454240" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
+      </svg>
+    </button>
+
+    <div id="project-images-stack" class="images-stack"></div>
+
+    <div id="wip-container" class="wip-container hidden">
+      <div class="svg-swap-box heading-wip" data-mobile-cycle="true">
+        <img src="assets/svg/wip-default.svg" alt="Work in Progress" class="svg-default" />
+        <img src="assets/svg/wip-hover.svg" alt="" class="svg-hover" aria-hidden="true" />
+      </div>
+
+      <div class="svg-swap-box cone-wrap" data-mobile-cycle="true">
+        <img src="assets/svg/cone-default.svg" alt="Traffic Cone" class="svg-default" />
+        <img src="assets/svg/cone-hover.svg" alt="" class="svg-hover" aria-hidden="true" />
+      </div>
+
+      <p class="text-12-reg wip-message">
+        This public presentation is not yet complete. If you're particularly curious in this project, I would love to present it to you personally. All you need to do is send me an email expressing your interest.
+      </p>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

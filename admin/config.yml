@@ -1,0 +1,29 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/projects"
+public_folder: "assets/projects"
+
+collections:
+  - name: "portfolio_data"
+    label: "Portfolio Projects"
+    files:
+      - label: "All Projects (Drag to Reorder)"
+        name: "projects_list"
+        file: "projects.json"
+        fields:
+          - label: "Projects"
+            name: "projects"
+            widget: "list"
+            summary: "{{fields.title}} ({{fields.year}})"
+            fields:
+              - { label: "Project Title", name: "title", widget: "string" }
+              - { label: "Subtitle / Category", name: "subtitle", widget: "string" }
+              - { label: "Year", name: "year", widget: "string" }
+              - { label: "Thumbnail Image (PNG/JPG)", name: "thumbnail", widget: "image" }
+              - label: "Presentation Images (Leave empty to show Work in Progress page)"
+                name: "images"
+                widget: "list"
+                required: false
+                field: { label: "Presentation Slide (JPG/PNG)", name: "image", widget: "image" }
